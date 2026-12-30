@@ -59,6 +59,11 @@ but not for giving it to others.
 `tools/talk_on_device.py` puts a recorded conversation on a device or emulator for `ConversationTest`, which
 downloads the languages, plays it and checks who said what.
 
-## Licenses
+## License
 
-tinyasr and tinytranslate: Apache-2.0 (see `vendor/*/LICENSE`). Silero VAD, which detects speech: MIT.
+Dragoman is licensed under the Apache License 2.0, see [LICENSE](LICENSE).
+
+It contains work of others under their own licenses:
+
+- tinyasr and tinytranslate: Apache-2.0, see `vendor/*/LICENSE`.
+- Silero VAD, which detects speech: MIT, see [silero_vad.LICENSE](native/assets/silero_vad.LICENSE).
