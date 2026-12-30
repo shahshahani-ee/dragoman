@@ -1,0 +1,7 @@
+<!-- Two people's words, one after the other. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#F2B35A" android:pathData="M38,32h26c5.5,0 10,4.5 10,10v6c0,5.5 -4.5,10 -10,10H46l-8,8v-8.3c-5.5,0 -9,-4.2 -9,-9.7v-6c0,-5.5 3.5,-10 9,-10z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M56,52h14c5.5,0 9,4.5 9,10v4c0,5.5 -3.5,9.7 -9,9.7V84l-8,-8H50c-5.5,0 -10,-4.5 -10,-10v-1.5l4.5,-4.5H64c6,0 11,-3.4 12,-8z" />
+</vector>

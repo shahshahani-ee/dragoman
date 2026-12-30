@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">My Translator</string>
+
+    <string name="box_empty">What the other person says in %1$s appears here in %2$s.</string>
+    <string name="original">Original</string>
+    <string name="speaking">Speaking</string>
+    <string name="change_language">%1$s, change language</string>
+    <string name="start">Start listening</string>
+    <string name="stop">Stop listening</string>
+    <string name="turn_box">Turn the upper box around</string>
+    <string name="clear">Clear the conversation</string>
+    <string name="copy">Copy</string>
+    <string name="was_other">This was %1$s</string>
+    <string name="was_it_other">Was this %1$s?</string>
+
+    <string name="status_off">Tap to start, then just talk</string>
+    <string name="status_starting">Getting ready…</string>
+    <string name="status_listening">Listening to both of you</string>
+    <string name="status_finishing">Finishing the last words…</string>
+    <string name="status_silenced">Another app is using the microphone</string>
+
+    <string name="problem_microphone">The microphone isn\'t available. Close other apps that use it, then try again.</string>
+    <string name="problem_failed">Listening stopped because of a problem in the app. Try again. If it keeps happening, remove the language and download it again.</string>
+    <string name="problem_translation">Some of it couldn\'t be translated. If it keeps happening, remove the language and download it again.</string>
+    <string name="problem_sound">That was too long ago, or no words were found in the other language.</string>
+
+    <string name="setup_text">%1$s and %2$s work without internet once they are on this phone.</string>
+    <string name="setup_download">Download %1$d MB</string>
+    <string name="setup_again">Try again</string>
+    <string name="setup_waiting">%1$s – waiting</string>
+    <string name="setup_running">%1$s – %2$d%%</string>
+    <string name="setup_done">%1$s – ready</string>
+    <string name="cancel_download">Cancel download</string>
+    <string name="download_network">No connection to the download server. Check your internet, then try again.</string>
+    <string name="download_damaged">The download arrived damaged and was thrown away. Try again.</string>
+    <string name="download_no_space">There isn\'t enough free space on this phone. Free some up, then try again.</string>
+    <string name="download_storage">The language couldn\'t be saved on this phone. Free some space or restart it, then try again.</string>
+
+    <string name="languages_title">Choose a language</string>
+    <string name="back">Back</string>
+    <string name="search">Search languages</string>
+    <string name="on_this_phone">On this phone</string>
+    <string name="to_download">To download</string>
+    <string name="none_found">No language called “%1$s”.</string>
+    <string name="sounds_same">Sounds the same as %1$s, so the two can\'t be told apart</string>
+    <string name="size_mb">%1$d MB</string>
+    <string name="percent">%1$d%%</string>
+    <string name="remove_named">Remove %1$s</string>
+    <string name="remove_question">Remove %1$s?</string>
+    <string name="remove_text">You can download it again at any time.</string>
+    <string name="remove">Remove</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="permission_title">The microphone is needed</string>
+    <string name="permission_text">Without it the app can\'t hear you. What you say is never stored and never leaves this phone. Allow the microphone in the app\'s settings.</string>
+    <string name="open_settings">Open settings</string>
+</resources>
