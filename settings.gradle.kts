@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MyTranslator"
+rootProject.name = "Dragoman"
 include(":app")

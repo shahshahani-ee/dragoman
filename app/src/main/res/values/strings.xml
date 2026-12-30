@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">My Translator</string>
+    <string name="app_name">Dragoman</string>
 
     <string name="box_empty">What the other person says in %1$s appears here in %2$s.</string>
     <string name="original">Original</string>

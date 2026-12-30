@@ -3,7 +3,7 @@ name = "mytranslator"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
-description = "The part of My Translator (Android) that runs tinyasr, tinylid and tinytranslate"
+description = "The part of Dragoman (Android) that runs tinyasr, tinylid and tinytranslate"
 
 [lib]
 crate-type = ["cdylib", "rlib"]

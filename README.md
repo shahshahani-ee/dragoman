@@ -1,7 +1,7 @@
 # Dragoman
 
 *A dragoman was the interpreter between two peoples; the word shares its root with the Persian ترجمان
-(tarjomān). On the phone the app is called My Translator.*
+(tarjomān).*
 
 An Android app for two people who don't speak each other's language. Put the phone between them, tap the
 microphone, and talk. The app notices who is speaking by the language, writes down what is said, and shows
