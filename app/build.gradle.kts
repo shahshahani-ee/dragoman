@@ -18,7 +18,7 @@ android {
     ndkVersion = "25.2.9519653"
 
     defaultConfig {
-        applicationId = "com.virgobit.mytranslator"
+        applicationId = "io.github.shahshahani_ee.dragoman"
         minSdk = oldestAndroid
         targetSdk = 37
         versionCode = 1

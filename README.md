@@ -15,6 +15,12 @@ With German and Farsi (the languages it starts with):
 Everything runs on the phone. Internet is only used to download languages; neither sound nor text is stored
 or sent anywhere.
 
+## Installing
+
+Download the APK from the [latest release](https://github.com/shahshahani-ee/dragoman/releases/latest) on the
+phone and open it; Android asks once whether the browser may install apps. It needs Android 8 or later on a
+64-bit phone, and room for the languages (German and Farsi together: 129 MB).
+
 ## Using it
 
 - **Languages:** tap the language in a box to choose another. There are 76, in any combination of two that
